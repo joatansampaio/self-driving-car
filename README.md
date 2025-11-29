@@ -1,5 +1,8 @@
 ## Overview
 
+To play with it visit:
+- https://joatansampaio.github.io/self-driving-car/
+
 This project simulates a self-driving car using pure JavaScript and HTML5 canvas:
 
 - **No external libraries** – everything is done with vanilla JS and DOM APIs.
