@@ -68,4 +68,4 @@ This project simulates a self-driving car using pure JavaScript and HTML5 canvas
 
 - Base ideas and initial architecture from the YouTube course by Radu Mariescu-Istodor.
 - This project extends that base with additional features, UI, and training logic.
-```
+- [Self-driving car — JavaScript course](https://www.youtube.com/watch?v=Rs_rAxEsAvI)
